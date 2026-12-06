@@ -1,0 +1,20 @@
+{
+  "name": "blackjax",
+  "package": "blackjax",
+  "version": "1.0.0",
+  "title": "مكتبة blackjax — مكتبة blackjax للغة APL للغة APL",
+  "description": "مكتبة blackjax للغة APL. كلمات عربية للغة APL تلف حزمة blackjax.",
+  "entry": "blackjax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "blackjax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "blackjax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-blackjax"
+}
